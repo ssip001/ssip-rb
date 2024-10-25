@@ -12,7 +12,7 @@ module Qd3v
               client
                 .assistants
                 .modify(id: assistant.id, parameters: assistant.to_update_payload)
-            end.fmap { Structs::Assistant.new(**_1) }
+            end.fmap { Structs::Assistant.new(**it) }
           end
         end
       end

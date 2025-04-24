@@ -172,6 +172,7 @@ Layout/HashAlignment:
 
 # We have really deep namespacing sometimes, adding +10 to perfect 80
 # Ignore lines with block comments
+# TODO: Check if they added native instructions for end-of-line comments
 Layout/LineLength:
   Enabled: yes
   Max: 100
